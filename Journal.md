@@ -1,0 +1,15 @@
+### November 8th
+- hand-drew storyboard detailing relationships between views
+- created fresh project and repo
+- added basic UI elements to Home View Controller (VC)
+- pressing "Take Test" brings user to pre-test survey 
+- experiencing some issues with RK formatting (see Issue #1)
+- attempted to build memory test using RK (see Issue #2)
+- attempted to add another Task VC for memory test (see Issue #3)
+
+### November 11th
+- created Core Data Model with entities 
+- pressing "Log Commute" brings user to New Commute VC
+- used MoonRunner tutorial to start fleshing out New Commute VC (starting, stopping, etc.)
+- created segue between New Commute VC to Commute Details VC
+
