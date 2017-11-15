@@ -13,3 +13,7 @@
 - used MoonRunner tutorial to start fleshing out New Commute VC (starting, stopping, etc.)
 - created segue between New Commute VC to Commute Details VC
 
+### November 14th
+- fixed issue with start and stop button
+- integrating CoreLocation component to collect user's gps coordinates
+- looking into the modifying ORKQuestionStep to display an image as a question 
