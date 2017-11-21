@@ -28,3 +28,16 @@ TODO:
 - figure out Navigation Controllers
 - resolve RK issues
 - incorporate introduction to app, consent step, and demographics survey
+
+### November 16th
+- added MapView to Commute Details, but route won't display (Issue #4)
+
+TODO: 
+- figure out Navigation Controllers (if even necessary)
+- resolve RK issues (use value picker for answers with many questions?)
+- incorporate introduction to app, consent step, and demographics survey
+
+### November 20th
+- attempting to incorporate images into ORKQuestionStep... image still not being seen as a property. Will wait for apple's reply on GitHub issue.
+- may use another user's suggestion to present each page as a form with an image answer format and scale answer format, but will need to figure out how to make the image un-selectable 
+- added ConsentDocument and ConsentTask
