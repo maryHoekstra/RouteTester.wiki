@@ -41,3 +41,7 @@ TODO:
 - attempting to incorporate images into ORKQuestionStep... image still not being seen as a property. Will wait for apple's reply on GitHub issue.
 - may use another user's suggestion to present each page as a form with an image answer format and scale answer format, but will need to figure out how to make the image un-selectable 
 - added ConsentDocument and ConsentTask
+
+### November 21st
+- changes in RK files aren't rendering (tried making labels hidden, changing label colour, etc.)
+- added an onboarding view controller that is only dismissed when user consents. Must figure out way to present it when user first opens app.
