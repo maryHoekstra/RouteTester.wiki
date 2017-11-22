@@ -45,3 +45,6 @@ TODO:
 ### November 21st
 - changes in RK files aren't rendering (tried making labels hidden, changing label colour, etc.)
 - added an onboarding view controller that is only dismissed when user consents. Must figure out way to present it when user first opens app.
+
+### November 22nd
+- made "UserConsented" a User Default that is set to true when the user completes the consent task. If this value is false when the user opens their app, the onboarding view controller is presented. If true, the home view controller is presented.
