@@ -48,3 +48,8 @@ TODO:
 
 ### November 22nd
 - made "UserConsented" a User Default that is set to true when the user completes the consent task. If this value is false when the user opens their app, the onboarding view controller is presented. If true, the home view controller is presented.
+
+### November 25th
+- removed all traces of cocoapods, downloaded RK, and added it manually into project
+- changes in RK files now rendering 
+- made _placeholderLabel hidden in resetLabelText function for memory test
