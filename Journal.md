@@ -53,3 +53,4 @@ TODO:
 - removed all traces of cocoapods, downloaded RK, and added it manually into project
 - changes in RK files now rendering 
 - made _placeholderLabel hidden in resetLabelText function for memory test
+- can now present the home screen after the user gives consent (unfavourable delay, but it works for now)
