@@ -65,3 +65,9 @@ TODO:
 - handle results from surveys 
 - if a commute has been recorded, create memory test and notify user
 -> take subset of gps coordinates and present street view images from these coordinates in test
+
+### November 27th
+- trying to convert GMSPanoramaView to UIImage so it can be presented in the memory test
+- got help to do the conversion on StackOverflow, but street view image is just a grey loading screen
+- tried presenting GMSPanoramaView in a smaller subview instead and just got black loading screen
+- might need to try something else? maybe let view be full screen and overlay buttons on top?
