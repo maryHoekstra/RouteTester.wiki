@@ -54,3 +54,14 @@ TODO:
 - changes in RK files now rendering 
 - made _placeholderLabel hidden in resetLabelText function for memory test
 - can now present the home screen after the user gives consent (unfavourable delay, but it works for now)
+
+### November 26th
+- added transitions from consent task to demographics survey and from pre-test report to memory test
+- commute details screen is followed by navigation report 
+- moved location request to new commute VC instead of when app opens (more user-friendly)
+
+TODO:
+- give user notification when location services disabled
+- handle results from surveys 
+- if a commute has been recorded, create memory test and notify user
+-> take subset of gps coordinates and present street view images from these coordinates in test
