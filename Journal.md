@@ -71,3 +71,9 @@ TODO:
 - got help to do the conversion on StackOverflow, but street view image is just a grey loading screen
 - tried presenting GMSPanoramaView in a smaller subview instead and just got black loading screen
 - might need to try something else? maybe let view be full screen and overlay buttons on top?
+
+### November 28th
+- still no luck with conversion of GMSPanoramaView to UIImage...
+
+### November 29th
+- given an array of UIImages and arrays of string identifiers, the RK memory test can present the images programatically 
