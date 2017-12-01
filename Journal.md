@@ -78,3 +78,6 @@ TODO:
 ### November 29th
 - given an array of UIImages and arrays of string identifiers, the RK memory test can present the images programatically 
 - got GMSPanoramaViewDelegate working and panoramaDidMove is called, but still getting a grey loading screen as the image
+
+### November 30th
+- got Google Street View image to appear in a smaller view by adding the pano view as a subview 
