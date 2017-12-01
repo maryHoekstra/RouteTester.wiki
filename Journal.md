@@ -82,3 +82,8 @@ TODO:
 ### November 30th
 - got Google Street View image to appear in a smaller view by adding the pano view as a subview 
 - should I hack RK QuestionStep to display a view?
+
+### December 1st
+- can capture GMSPanoramaView as an image by adding it as a subview and then taking a snapshot of that subview after 2-3 seconds of delay so that the view has time to load
+- will need to convert all pano views to images in a "loading screen" before the user takes the test
+- can cover up the subview with another view and activity indicator 
