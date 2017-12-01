@@ -81,3 +81,4 @@ TODO:
 
 ### November 30th
 - got Google Street View image to appear in a smaller view by adding the pano view as a subview 
+- should I hack RK QuestionStep to display a view?
