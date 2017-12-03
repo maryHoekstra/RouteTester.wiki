@@ -90,3 +90,7 @@ TODO:
 
 TODO:
 - given several coordinates, loop through to generate panoviews, convert to images, and save images in array
+
+### December 3rd
+- can now loop through coordinates, presenting a panoview for each coordinate and taking a snapshot
+- images are added to array
