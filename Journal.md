@@ -98,3 +98,12 @@ TODO:
 - most recent run is fetched in memory test view controller and location objects are extracted for their coordinates (not a fan of having to fetch the last commute twice... but not sure how to *pass it from home vc to memory test view controller*?)
 - disabled "continue" button on loading page (memory test VC) until all images have been added to array
 - made a "Test" struct with an images property. This way, the images can be added in memory test VC and used in the memory test task. This will only work for storing *one test at a time* however and will not persist pass this use of the app...
+
+TODO:
+- look for any un-tested commutes when creating the test, rather than just the most recent
+- possibly store tests as persistent entities in CoreData, rather than in a global struct 
+- fix up the coordinates so the street view images are facing the right way
+- choose a random subset of the coordinates to present (right now we're using all of them)
+- add appropriate content in the consent task and surveys, and fix layout if necessary
+- clean up the UI
+- HANDLE RESULTS!!!
