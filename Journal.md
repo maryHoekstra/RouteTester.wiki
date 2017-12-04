@@ -94,3 +94,7 @@ TODO:
 ### December 3rd
 - can now loop through coordinates, presenting a panoview for each coordinate and taking a snapshot
 - images are added to array
+- home view controller now grabs user's most recent commute. If there is one, it navigates to the pre-test survey. If not, an alert pops up.
+- most recent run is fetched in memory test view controller and location objects are extracted for their coordinates (not a fan of having to fetch the last commute twice... but not sure how to *pass it from home vc to memory test view controller*?)
+- disabled "continue" button on loading page (memory test VC) until all images have been added to array
+- made a "Test" struct with an images property. This way, the images can be added in memory test VC and used in the memory test task. This will only work for storing *one test at a time* however and will not persist pass this use of the app...
