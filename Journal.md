@@ -107,3 +107,8 @@ TODO:
 - add appropriate content in the consent task and surveys, and fix layout if necessary
 - clean up the UI
 - HANDLE RESULTS!!!
+
+### December 9th
+
+TODO:
+- need to generate identifiers for every image used in the test
