@@ -110,5 +110,12 @@ TODO:
 
 ### December 9th
 
+- got geocoding to work for some cases (views that faced the road are now facing the street)
+- if geocoding returns an error, heading of 0 is returned and image is displayed as is 
+
 TODO:
 - need to generate identifiers for every image used in the test
+
+### December 10th
+- added image identifiers to the Test struct, where each identifier is the coordinate of the corresponding image
+- step and response identifiers are dynamically generated during the test to be "step0", "step1", etc.
