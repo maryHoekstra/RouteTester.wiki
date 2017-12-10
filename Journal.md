@@ -119,3 +119,12 @@ TODO:
 ### December 10th
 - added image identifiers to the Test struct, where each identifier is the coordinate of the corresponding image
 - step and response identifiers are dynamically generated during the test to be "step0", "step1", etc.
+
+Questions:
+How will we randomly choose which subset of images are used for the test?
+Do we want a set number of images for each test? Some commutes may only have 10 coordinates collected, while others may have 100...
+How will we generate lure images? Will the lures be based off of locations they've been, or will the same lures be used for every user? One lure per real image?
+
+- can generate random coordinates within a specified radius of a given coordinate (500m seems good)
+- will use these coordinates to generate lures 
+.... not perfect. ended up inside an opera theatre one time.
