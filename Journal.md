@@ -130,5 +130,5 @@ How will we generate lure images? Will the lures be based off of locations they'
 .... not perfect. ended up inside an opera theatre one time.
 
 - should probably enforce that a certain number of coordinates are collected on a commute (10? 15?)
-- if less, show pop-up when user tries to take a test 
+- if less than 10 coordinates are collected in a commute, error is displayed and commute is not saved 
 - if commute is longer than 10 coordinates, take random subset 
