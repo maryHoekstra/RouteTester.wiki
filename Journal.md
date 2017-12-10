@@ -128,3 +128,7 @@ How will we generate lure images? Will the lures be based off of locations they'
 - can generate random coordinates within a specified radius of a given coordinate (500m seems good)
 - will use these coordinates to generate lures 
 .... not perfect. ended up inside an opera theatre one time.
+
+- should probably enforce that a certain number of coordinates are collected on a commute (10? 15?)
+- if less, show pop-up when user tries to take a test 
+- if commute is longer than 10 coordinates, take random subset 
