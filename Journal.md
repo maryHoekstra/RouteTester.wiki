@@ -136,3 +136,17 @@ How will we generate lure images? Will the lures be based off of locations they'
 TODO:
 - handle results 
 - test wirelessly?
+
+### December 11th
+- testing app on phone (connected to computer)
+- scrolling works! 
+- *time stops when screen goes black......*
+- can't actually record a commute because phone isn't moving!
+- trying to find a way to add a time limit to questions in RK
+- trying to make UI buttons consistent with blue, rounded outline. May need to create a custom button class that mimics RK buttons, as just using ORKBorderedButton doesn't seem to work.
+
+TODO:
+- need to add an "About" page to describe purpose of study 
+- need to finalize app name, logo, and UI scheme 
+- need to finalize content for consent step
+- need to handle results from surveys and memory test - store in core data, or send away?
