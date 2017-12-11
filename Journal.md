@@ -142,8 +142,10 @@ TODO:
 -> scrolling works! but is inconvenient for the memory test. Should try to fix formatting.
 -> *time stops when screen goes black......*
 -> can't actually record a commute because phone isn't moving!
+-> images still not being captured properly at times because of the heading changes. Need to increase delay.
 
 - trying to find a way to add a time limit to questions in RK
+-> apparently can find out how long user took to answer each step, but that's it so far
 - trying to make UI buttons consistent with blue, rounded outline. May need to create a custom button class that mimics RK buttons, as just using ORKBorderedButton doesn't seem to work.
 
 TODO:
@@ -151,3 +153,5 @@ TODO:
 - need to finalize app name, logo, and UI scheme 
 - need to finalize content for consent step
 - need to handle results from surveys and memory test - store in core data, or send away?
+stretch goals:
+- get map working on commute details page 
