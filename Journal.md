@@ -132,3 +132,7 @@ How will we generate lure images? Will the lures be based off of locations they'
 - should probably enforce that a certain number of coordinates are collected on a commute (10? 15?)
 - if less than 10 coordinates are collected in a commute, error is displayed and commute is not saved 
 - if commute is longer than 10 coordinates, take random subset (shuffle and take prefix)
+
+TODO:
+- handle results 
+- test wirelessly?
