@@ -139,9 +139,10 @@ TODO:
 
 ### December 11th
 - testing app on phone (connected to computer)
-- scrolling works! 
-- *time stops when screen goes black......*
-- can't actually record a commute because phone isn't moving!
+-> scrolling works! but is inconvenient for the memory test. Should try to fix formatting.
+-> *time stops when screen goes black......*
+-> can't actually record a commute because phone isn't moving!
+
 - trying to find a way to add a time limit to questions in RK
 - trying to make UI buttons consistent with blue, rounded outline. May need to create a custom button class that mimics RK buttons, as just using ORKBorderedButton doesn't seem to work.
 
