@@ -155,3 +155,16 @@ TODO:
 - need to handle results from surveys and memory test - store in core data, or send away?
 stretch goals:
 - get map working on commute details page 
+
+- added About page
+- Chelsea working on logo
+- adding another form item to the memory test that lets the user rate the quality of the image. Options will be "Image didn't load", "Image not of building", and "Clear image of building" or something along those lines. 
+- trying to handle the results from the memory test
+- if the user said that 2 or more images didn't load properly, want to increase the delay between presenting the view and taking the snapshot (will need to make *delay* a user default)
+
+
+TODO:
+- finish handling results
+- adjust lure generation method to ensure that none of the random coordinates are actually on the user's route
+- need to fix up map and add it back to commute details page 
+- add constraints such that pages render properly on different phone sizes 
