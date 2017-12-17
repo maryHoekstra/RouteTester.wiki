@@ -171,3 +171,7 @@ TODO:
 
 ### December 16th
 - Commute details now shows map with route!
+
+### December 17th 
+- made BorderedButton class that mimics RK buttons (blue, round borders, width = 130, height = 36)
+- attempting to email results to myself so I can test a route on my phone and see the results 
