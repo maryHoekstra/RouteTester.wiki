@@ -168,3 +168,6 @@ TODO:
 - adjust lure generation method to ensure that none of the random coordinates are actually on the user's route
 - need to fix up map and add it back to commute details page 
 - add constraints such that pages render properly on different phone sizes 
+
+### December 16th
+- Commute details now shows map with route!
